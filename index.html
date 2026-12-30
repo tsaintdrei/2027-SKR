@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Constellation of Us</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg id="deco" aria-hidden="true"></svg>
+  <h1>Constellation of Us</h1>
+  <svg id="sky" viewBox="0 0 400 400">
+    <defs>
+      <radialGradient id="g">
+        <stop offset="0" stop-color="#ffd58a"/>
+        <stop offset="1" stop-color="#ffd58a" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+  </svg>
+  <div id="poem" aria-live="polite"><p>Tap anywhere to begin.</p></div>
+
+  <audio id="bgm" src="Sigurado.MP3" loop preload="auto"></audio>
+
+  <script src="poem.js"></script>
+  <script src="animals.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
